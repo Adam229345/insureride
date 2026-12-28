@@ -1,0 +1,25 @@
+name: insureride
+description: Manage vehicle insurance, renewals and claims.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+  path_provider: ^2.1.4
+  image_picker: ^1.1.2
+  file_selector: ^1.0.3
+  open_filex: ^4.5.0
+  flutter_local_notifications: ^19.0.0
+  timezone: ^0.10.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
